@@ -26,22 +26,6 @@ My interests include **Robotics, Computer Vision, Edge AI, Autonomous Systems, E
 
 - <img width="20" height="20" src="https://img.icons8.com/3d-fluency/94/network-cable.png" alt="network-cable"/> **Networking:** TCP/IP, Tailscale, Nginx, STUN/TURN, MQTT, Network Diagnostics
     
-<h2 align="Center"> Stuff I worked on last week  <img src = "https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/needABreak.gif" width = 50px height= 50px> </h2>
-<div align="Center">
-<a  href="https://github.com/umerghafoor">
-<picture>
-  <source 
-    media="(prefers-color-scheme: dark)"
-    srcset="https://github-stats-beta-seven.vercel.app/api/stats-card?username=umerghafoor&wakatime=umerghafoor&theme=dark"
-  />
-  <source 
-    media="(prefers-color-scheme: light)"
-    srcset="https://github-stats-beta-seven.vercel.app/api/stats-card?username=umerghafoor&wakatime=umerghafoor&theme=light"
-  />
-  <img 
-    src="https://github-stats-beta-seven.vercel.app/api/stats-card?username=umerghafoor&wakatime=umerghafoor&theme=light"
-  />
-</picture>
 
 </a>
 <br>
